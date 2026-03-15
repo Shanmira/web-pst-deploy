@@ -3022,16 +3022,16 @@ bpstjjb@gmail.com	081328766770	Lainnya	2025-04-29	A	B	\N	2025-04-29 18:06:59.994
 --
 
 COPY public.users (id, name, email, organization, role) FROM stdin;
-4	fikri anggara dev	dev.fikrianggara@gmail.com	Badan Pusat Statistik	operator
-5	Fikri Septrian Anggara	work.fikrianggara@gmail.com		user
+4	fikri anggara dev	dev.fikrianggara@gmail.com	Badan Pusat Statistik Kabupaten Tanjung Jabung Barat	operator
+5	Fikri Septrian Anggara	work.fikrianggara@gmail.com	 Badan Pusat Statistik Kabupaten Tanjung Jabung Barat	user
 3	Fikri Septrian Anggara	fikriseptriananggara@gmail.com	Badan Pusat Statistik Kabupaten Tanjung Jabung Barat	admin
-7	Zona Integritas 1507	zonaintegritas1507@gmail.com		user
-8	Apni Trisnawati	apni.lina@gmail.com		user
+7	Zona Integritas 1507	zonaintegritas1507@gmail.com Badan Pusat Statistik Kabupaten Tanjung Jabung Barat		user
+8	Apni Trisnawati	apni.lina@gmail.com	Badan Pusat Statistik Kabupaten Tanjung Jabung Barat	user
 6	Operator BPS 1507	bpstjjb@gmail.com	Badan Pusat Statistik Kabupaten Tanjung Jabung Barat	operator
-9	Nur Hidayah Apriliani	heda.aprilia@gmail.com		user
-10	Selamat Datang	prlnhdyhnr@gmail.com		user
-11	IPDS BPS Kabupaten Tanjung Jabung Barat	ipds.bpstanjabbar@gmail.com		user
-12	mudjiono	mudji6981@gmail.com		user
+9	Nur Hidayah Apriliani	heda.aprilia@gmail.com	Badan Pusat Statistik Kabupaten Tanjung Jabung Barat	user
+10	Selamat Datang	prlnhdyhnr@gmail.com	Badan Pusat Statistik Kabupaten Tanjung Jabung Barat	user
+11	IPDS BPS Kabupaten Tanjung Jabung Barat	ipds.bpstanjabbar@gmail.com	Badan Pusat Statistik Kabupaten Tanjung Jabung Barat	user
+12	mudjiono	mudji6981@gmail.com	 Badan Pusat Statistik Kabupaten Tanjung Jabung Barat	user
 \.
 
 

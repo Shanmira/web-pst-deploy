@@ -1,0 +1,8 @@
+import postgres from "postgres";
+
+const connectionString = process.env.DATABASE_URL!;
+
+export const client = postgres(connectionString, {
+	ssl: "require",
+	prepare: false,
+})

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { RootProvider } from "@/provider/root";
 import { Plus_Jakarta_Sans } from "next/font/google";
-import { Session } from "next-auth";
+import { getServerSession } from "next-auth";
+import { authOptions } from "@/lib/auth";
 import "./globals.css";
 import Navbar from "@/components/sections/navbar";
 import { Footer } from "@/components/sections/footer";
@@ -19,16 +20,14 @@ export const metadata: Metadata = {
 
 export default async function RootLayout({
   children,
-  session,
 }: Readonly<{
   children: React.ReactNode;
-  session: Session;
 }>) {
 
   const session = await getServerSession(authOptions)
 
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className="scroll-smooth"> 
       <RootProvider session={session}>
         <body className={`${pjs} antialiased relative `}>
           <Navbar />
